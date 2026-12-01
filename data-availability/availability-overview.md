@@ -48,7 +48,7 @@ Permanent NISAR instrument data gap exists between `2026-07-27T22:03:25Z` and `2
 
 :::
 
-The PROVISIONAL products are generated using the [NISAR Composite Release ID (CRID) P05023](https://www.earthdata.nasa.gov/data/platforms/space-based-platforms/nisar/nisar-composite-release-id-crid#toc-p05023), and are available for all acquisitions starting June 17, 2026. Users should take care if they choose to combine PROVISIONAL products with BETA products (generated at lower CRID numbers than P05023) or with VALIDATED products (generated at CRID P05036 and higher) in analysis workflows, as some differences will be due to changes in the processing software.
+The PROVISIONAL products are generated using the [NISAR Composite Release ID (CRID) P05023](https://www.earthdata.nasa.gov/data/platforms/space-based-platforms/nisar/nisar-composite-release-id-crid#toc-p05023), and are available for all acquisitions from June 17, 2026, until partway through October 23, 2026. Users should take care if they choose to combine PROVISIONAL products with BETA products (generated at lower CRID numbers than P05023) or with VALIDATED products (generated at CRID P05036 and higher) in analysis workflows, as some differences will be due to changes in the processing software.
 
 ### Supplemental Provisional Products
 
