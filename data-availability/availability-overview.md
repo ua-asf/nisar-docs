@@ -13,7 +13,7 @@ In addition, [NISAR S-band products](https://bhoonidhi.nrsc.gov.in/NISAR/NisarPr
 
 {button}`Find NISAR VALIDATED L-Band Data <https://search.asf.alaska.edu/#/?prodConfig=PR&dataMaturity=VALIDATED>`
 
-NISAR VALIDATED datasets were released November 6, 2026. These products are fully calibrated and validated, and collections are available for all mission products from Level 0 through Level 2. VALIDATED collections include products for all L-band NISAR acquisitions starting October 21, 2026.
+NISAR VALIDATED datasets were released November 6, 2026. Refer to the [release notes](#release-notes-p05036) for more information. These products are fully calibrated and validated, and collections are available for all mission products from Level 0 through Level 2. VALIDATED collections include products for all L-band NISAR acquisitions starting October 21, 2026.
 
 While the [maturity levels](#nisar-maturity-levels) for PROVISIONAL and BETA products are included in the collection names, VALIDATED collections are distinguished by not indicating a maturity level. 
 
@@ -22,7 +22,7 @@ VALIDATED Level 3 [Soil Moisture (SME2)](#sme2-product-overview) products are no
 (validated-known-issues)=
 ### Known Issues
 
-Most of the known issues identified in the [BETA](./product-known-issues.md) and [PROVISIONAL](./provisional-known-issues.md) products have been resolved, but there are still some [known issues](#nisar-validated-known-issues) in the VALIDATED data products.
+Most of the known issues identified in the [BETA](./product-known-issues.md) and [PROVISIONAL](./provisional-known-issues.md) products have been resolved, but there are still some known issues and limitations in the VALIDATED data products, which are summarized on the [validated known issues](#nisar-validated-known-issues) page. Refer to the [release notes](#release-notes-p05036) page for descriptions of the improvements that have been made with this release and the remaining known issues and limitations.
 
 (validated-crid)=
 ### NISAR Composite Release ID (CRID)
