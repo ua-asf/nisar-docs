@@ -18,7 +18,7 @@ Fully calibrated and validated NISAR data products are now available for Level 0
 
 [Learn more about VALIDATED data](#nisar-validated-data-nov) and the [expected timeline for the validated reprocessing campaign](#validated-reprocessing).
 
-Note that VALIDATED data is not yet available for [Level 3 Soil Moisture (SME2) product](#sme2-product-maturity-level).
+Note that VALIDATED [Level 3 Soil Moisture (SME2) products](#sme2-product-maturity-level) are not yet available.
 :::
 
 (nisar-maturity-levels)=
