@@ -80,6 +80,9 @@ Spatial distribution of the archived pre-calibration NISAR data products, highli
 
 NISAR has continually collected L-band data over nearly all global landmasses since August 2025. @data-acquisition-extent shows the spatial extent of the collected data. The [NISAR Reference Observation Plan](https://experience.arcgis.com/experience/6052a864cd01459393884a7f751558e3) provides a more detailed, interactive map of NISAR data acquisitions.
 
+For the information on the latest improvements and remaining known issues and limitations, refer to the [release notes page](#release-notes-p05036). 
+
+
 ```{figure} ../assets/data-acquisition-extent.png
 :label: data-acquisition-extent
 :alt: Map of the spatial extent of NISAR data collection.
@@ -99,7 +102,7 @@ An [initial release](https://www.earthdata.nasa.gov/news/nisar-sample-data-produ
 
 (timeline-february)=
 ### Feb 2026: Pre-calibration products
-A [larger volume](https://www.earthdata.nasa.gov/news/nisar-release-over-100000-new-data-product-files) of pre-calibration global data products became available on February 27, 2026. This release included over 100,000 Level 1-3 products totaling over 500 TB of science data. These datasets are marked as BETA, as they are not yet fully calibrated.
+A [larger volume](https://www.earthdata.nasa.gov/news/nisar-release-over-100000-new-data-product-files) of pre-calibration global data products became available on February 27, 2026. This release included over 100,000 Level 1-3 products totaling over 500 TB of science data. These datasets are marked as BETA, as they are not yet fully calibrated. 
 
 (timeline-calibrated-forward-processing)=
 ### Jul 2026: Provisional products
@@ -112,7 +115,7 @@ Note that the [Level 3 Soil Moisture (SME2) products in the PROVISIONAL collecti
 (timeline-validated-products)=
 ### Nov 2026: Validated products (L0-2)
 
-[Validated NISAR Level 0-2 products were released on November 6, 2026](#nisar-validated-data-nov). This release includes products from all L-band NISAR acquisitions starting October 21, 2026.
+[Validated NISAR Level 0-2 products were released on November 6, 2026](#nisar-validated-data-nov). This release includes products from all L-band NISAR acquisitions starting October 21, 2026. Refer to the [release notes](#release-notes-p05036) for more information on improvements and outstanding issues. 
 
 (validated-reprocessing)=
 ### 2027: Validated reprocessing
