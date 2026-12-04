@@ -80,9 +80,6 @@ Spatial distribution of the archived pre-calibration NISAR data products, highli
 
 NISAR has continually collected L-band data over nearly all global landmasses since August 2025. @data-acquisition-extent shows the spatial extent of the collected data. The [NISAR Reference Observation Plan](https://experience.arcgis.com/experience/6052a864cd01459393884a7f751558e3) provides a more detailed, interactive map of NISAR data acquisitions.
 
-For the information on the latest improvements and remaining known issues and limitations, refer to the [release notes page](#release-notes-p05036). 
-
-
 ```{figure} ../assets/data-acquisition-extent.png
 :label: data-acquisition-extent
 :alt: Map of the spatial extent of NISAR data collection.
