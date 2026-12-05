@@ -7,6 +7,11 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [0.4.42]
 
+### Changed
+- Added additional cross-referencing and updated date range for provisional data
+
+## [0.4.42]
+
 ### Added
 - [Release notes](data-availability/release-notes.md) page for Validated data
 - Entries to Known Issues and Limitations table on the [Known Issues and Limitations](data-availability/nisar-known-issues.md) page for Validated data
