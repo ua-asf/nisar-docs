@@ -112,7 +112,9 @@ Note that the [Level 3 Soil Moisture (SME2) products in the PROVISIONAL collecti
 (timeline-validated-products)=
 ### Nov 2026: Validated products (L0-2)
 
-[Validated NISAR Level 0-2 products were released on November 6, 2026](#nisar-validated-data-nov). This release included products from all L-band NISAR acquisitions starting October 21, 2026. Refer to the [release notes](#release-notes-p05036) for descriptions of the [improvements that have been made with this release](#p05036-whats-new) and the remaining [known issues](#p05036-known-issues) and [limitations](#p05036-characteristics-limitations).
+[Validated NISAR Level 0-2 products were released on November 6, 2026](#nisar-validated-data-nov). The VALIDATED collections include [Level 0-2](#nisar-product-levels) products for all L-band NISAR acquisitions starting October 21, 2026. Refer to the [release notes](#release-notes-p05036) for descriptions of the [improvements that have been made with this release](#p05036-whats-new) and the remaining [known issues](#p05036-known-issues) and [limitations](#p05036-characteristics-limitations).
+
+Note that there are not yet VALIDATED products available for [Level 3 Soil Moisture (SME2) products](#sme2-product-maturity-level). 
 
 (validated-reprocessing)=
 ### 2027: Validated reprocessing
