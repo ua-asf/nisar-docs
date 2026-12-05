@@ -163,6 +163,7 @@ In the transition between provisional to validated products, interferometric pro
 
 These interferograms will be available for later acquisitions dated October 21, 2026 onward, paired with acquisitions 12 days earlier, or at longer 12-day intervals where needed to find the first suitable earlier acquisition. They will be reprocessed in a future campaign using consistent CRIDs.
 
+(p05036-characteristics-limitations)=
 ### Product Characteristics and Limitations
 
 #### Soil Moisture (SME2) products
