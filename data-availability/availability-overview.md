@@ -22,7 +22,7 @@ VALIDATED Level 3 [Soil Moisture (SME2)](#sme2-product-overview) products are no
 (validated-known-issues)=
 ### Known Issues
 
-Most of the known issues identified in the [BETA](./product-known-issues.md) and [PROVISIONAL](./provisional-known-issues.md) products have been resolved, but there are still some known issues and limitations in the VALIDATED data products, which are summarized on the [validated known issues](#nisar-validated-known-issues) page. Refer to the [release notes](#release-notes-p05036) page for descriptions of the improvements that have been made with this release and the remaining known issues and limitations.
+Most of the known issues identified in the [BETA](./product-known-issues.md) and [PROVISIONAL](./provisional-known-issues.md) products have been resolved, but there are still some known issues and limitations in the VALIDATED data products, which are summarized on the [validated known issues](#nisar-validated-known-issues) page. Refer to the [release notes](#release-notes-p05036) for descriptions of the [improvements that have been made with this release](#p05036-whats-new) and the remaining [known issues](#p05036-known-issues) and [limitations](#p05036-characteristics-limitations).
 
 (validated-crid)=
 ### NISAR Composite Release ID (CRID)
@@ -112,7 +112,7 @@ Note that the [Level 3 Soil Moisture (SME2) products in the PROVISIONAL collecti
 (timeline-validated-products)=
 ### Nov 2026: Validated products (L0-2)
 
-[Validated NISAR Level 0-2 products were released on November 6, 2026](#nisar-validated-data-nov). This release included products from all L-band NISAR acquisitions starting October 21, 2026. Refer to the [release notes](#release-notes-p05036) for more information about the [improvements implemented](#p05036-whats-new) and remaining [issues](#p05036-known-issues) and [limitations](#p05036-characteristics-limitations) impacting these products. 
+[Validated NISAR Level 0-2 products were released on November 6, 2026](#nisar-validated-data-nov). This release included products from all L-band NISAR acquisitions starting October 21, 2026. Refer to the [release notes](#release-notes-p05036) for descriptions of the [improvements that have been made with this release](#p05036-whats-new) and the remaining [known issues](#p05036-known-issues) and [limitations](#p05036-characteristics-limitations).
 
 (validated-reprocessing)=
 ### 2027: Validated reprocessing
