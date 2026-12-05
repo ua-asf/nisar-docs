@@ -13,7 +13,7 @@ In addition, [NISAR S-band products](https://bhoonidhi.nrsc.gov.in/NISAR/NisarPr
 
 {button}`Find NISAR VALIDATED L-Band Data <https://search.asf.alaska.edu/#/?prodConfig=PR&dataMaturity=VALIDATED>`
 
-NISAR VALIDATED datasets were released November 6, 2026. These products are fully calibrated and validated, and collections are available for all mission products from Level 0 through Level 2. VALIDATED collections include products for all L-band NISAR acquisitions starting October 21, 2026.
+NISAR VALIDATED datasets were released November 6, 2026. The VALIDATED collections include fully calibrated and validated [Level 0-2](#nisar-maturity-levels) products for all L-band NISAR acquisitions starting October 21, 2026. Refer to the [release notes](#release-notes-p05036) for more information. 
 
 While the [maturity levels](#nisar-maturity-levels) for PROVISIONAL and BETA products are included in the collection names, VALIDATED collections are distinguished by not indicating a maturity level. 
 
@@ -22,7 +22,9 @@ VALIDATED Level 3 [Soil Moisture (SME2)](#sme2-product-overview) products are no
 (validated-known-issues)=
 ### Known Issues
 
-Most of the known issues identified in the [BETA](./product-known-issues.md) and [PROVISIONAL](./provisional-known-issues.md) products have been resolved, but there are still some [known issues](#nisar-validated-known-issues) in the VALIDATED data products.
+Most of the known issues identified in the [BETA](./product-known-issues.md) and [PROVISIONAL](./provisional-known-issues.md) products have been resolved, but there are still some known issues and limitations in the VALIDATED data products, which are summarized on the [validated known issues](#nisar-validated-known-issues) page. 
+
+Refer to the [release notes](#release-notes-p05036) for descriptions of the [improvements that have been made with this release](#p05036-whats-new) and the remaining [known issues](#p05036-known-issues) and [limitations](#p05036-characteristics-limitations).
 
 (validated-crid)=
 ### NISAR Composite Release ID (CRID)
@@ -48,7 +50,7 @@ Permanent NISAR instrument data gap exists between `2026-07-27T22:03:25Z` and `2
 
 :::
 
-The PROVISIONAL products are generated using the [NISAR Composite Release ID (CRID) P05023](https://www.earthdata.nasa.gov/data/platforms/space-based-platforms/nisar/nisar-composite-release-id-crid#toc-p05023), and are available for all acquisitions starting June 17, 2026. Users should take care if they choose to combine PROVISIONAL products with BETA products (generated at lower CRID numbers than P05023) or with VALIDATED products (generated at CRID P05036 and higher) in analysis workflows, as some differences will be due to changes in the processing software.
+The PROVISIONAL products are generated using the [NISAR Composite Release ID (CRID) P05023](https://www.earthdata.nasa.gov/data/platforms/space-based-platforms/nisar/nisar-composite-release-id-crid#toc-p05023). They are available for all acquisitions from June 17, 2026 until partway through October 23, 2026. Users should take care if they choose to combine PROVISIONAL products with BETA products (generated at lower CRID numbers than P05023) or with VALIDATED products (generated at CRID P05036 and higher) in analysis workflows, as some differences will be due to changes in the processing software.
 
 ### Supplemental Provisional Products
 
@@ -99,7 +101,7 @@ An [initial release](https://www.earthdata.nasa.gov/news/nisar-sample-data-produ
 
 (timeline-february)=
 ### Feb 2026: Pre-calibration products
-A [larger volume](https://www.earthdata.nasa.gov/news/nisar-release-over-100000-new-data-product-files) of pre-calibration global data products became available on February 27, 2026. This release included over 100,000 Level 1-3 products totaling over 500 TB of science data. These datasets are marked as BETA, as they are not yet fully calibrated.
+A [larger volume](https://www.earthdata.nasa.gov/news/nisar-release-over-100000-new-data-product-files) of pre-calibration global data products became available on February 27, 2026. This release included over 100,000 Level 1-3 products totaling over 500 TB of science data. These datasets are marked as BETA, as they are not yet fully calibrated. 
 
 (timeline-calibrated-forward-processing)=
 ### Jul 2026: Provisional products
@@ -112,7 +114,9 @@ Note that the [Level 3 Soil Moisture (SME2) products in the PROVISIONAL collecti
 (timeline-validated-products)=
 ### Nov 2026: Validated products (L0-2)
 
-[Validated NISAR Level 0-2 products were released on November 6, 2026](#nisar-validated-data-nov). This release includes products from all L-band NISAR acquisitions starting October 21, 2026.
+[Validated NISAR Level 0-2 products were released on November 6, 2026](#nisar-validated-data-nov). The VALIDATED collections include [Level 0-2](#nisar-product-levels) products for all L-band NISAR acquisitions starting October 21, 2026. Refer to the [release notes](#release-notes-p05036) for descriptions of the [improvements that have been made with this release](#p05036-whats-new) and the remaining [known issues](#p05036-known-issues) and [limitations](#p05036-characteristics-limitations).
+
+Note that there are not yet VALIDATED products available for [Level 3 Soil Moisture (SME2) products](#validated-sme2).
 
 (validated-reprocessing)=
 ### 2027: Validated reprocessing
@@ -121,8 +125,9 @@ Once forward processing of validated products is underway and any algorithm upda
 
 This reprocessing campaign will generate new versions of Level 0-2 products from the global backlog of all L-band data collected during the science phase of the mission. Data products will be continually published to ASF and made publicly available as they are generated during the reprocessing effort.
 
+(validated-sme2)=
 ### 2027: Validated SME2 products
 
-Once there are sufficiently long time series of validated GCOV products available to validate and refine the Level 3 Soil Moisture (SME2) products, there will be a VALIDATED SME2 collection added to the archive. Until that time, SME2 products will continue to be added to the PROVISIONAL SME2 collection. 
+Once there are sufficiently long time series of validated GCOV products available to validate and refine the Level 3 Soil Moisture (SME2) products, there will be a VALIDATED SME2 collection added to the archive. Until that time, SME2 products will continue to be added to the [PROVISIONAL SME2 collection](#sme2-product-maturity-level). 
 
 

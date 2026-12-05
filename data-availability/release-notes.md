@@ -4,6 +4,7 @@ short_title: Release Notes
 (release-notes)=
 # NISAR Validated Products 
 
+(release-notes-p05036)=
 ## Release Notes: CRID P05036
 
 ### Release Overview
@@ -12,7 +13,7 @@ Starting with this release, NISAR Level 0 through Level 2 products are designate
 
 The project and science teams have examined hundreds of thousands of data products at global and regional scales, both synoptically and through detailed scene analysis. From this analysis, the team has determined that the L0–L2 products are validated and suitable for science, with remaining issues reported below and tracked on the @nisar-validated-known-issues page. 
 
-New L0–L2 products starting with this release are marked VALIDATED and will be found in the Earthdata validated archive.
+New L0–L2 products starting with this release are marked as VALIDATED and stored in the [NISAR VALIDATED collections in the Earthdata archive](#collection-short-names). <!--#TODO: add a section somewhere that talks about how to search for product maturity across platforms -->
 
 These products are processed with [NISAR Composite Release ID (CRID) P05036](https://www.earthdata.nasa.gov/data/platforms/space-based-platforms/nisar/nisar-composite-release-id-crid#toc-p05036). Documented known issues are being worked on and will be resolved or mitigated in future releases.
 
@@ -44,14 +45,14 @@ Earlier data affected by the radiometric calibration issue will be replaced by V
 
 #### Radiometric and Polarimetric Calibration
 
-Products acquired after November 12, 2026, have significantly improved radiometric and polarimetric calibration, including corrections for polarimetric channel imbalance. 
+As a result of adjustments made to the NISAR L-band sensor configuration, products acquired after November 12, 2026, have significantly improved radiometric and polarimetric calibration, including corrections for polarimetric channel imbalance. 
 
 P05036 products acquired after this date do not require [the 59° phase correction previously published for provisional products](#provisional-polarimetric-calibration). Calibration issues affecting P05036 products acquired earlier than November 12 are described in [Known Issues](#issue-calibration-earlier-data).
 
 (p05036-fix-l0b)=
 #### L0B Update
 
-The timestamp issue that caused incomplete L0B products has been resolved in VALIDATED products. 
+The [timestamp issue that caused incomplete L0B products](#provisional-issue-incomplete-l0b-products) has been resolved in VALIDATED products. 
 
 This issue affected downstream products, causing defocused RSLC images, missing data, and decorrelation in InSAR products. It accounted for most issues reported to the Earthdata Forum for PROVISIONAL products.
 
@@ -162,6 +163,7 @@ In the transition between provisional to validated products, interferometric pro
 
 These interferograms will be available for later acquisitions dated October 21, 2026 onward, paired with acquisitions 12 days earlier, or at longer 12-day intervals where needed to find the first suitable earlier acquisition. They will be reprocessed in a future campaign using consistent CRIDs.
 
+(p05036-characteristics-limitations)=
 ### Product Characteristics and Limitations
 
 #### Soil Moisture (SME2) products

@@ -18,7 +18,7 @@ Fully calibrated and validated NISAR data products are now available for Level 0
 
 [Learn more about VALIDATED data](#nisar-validated-data-nov) and the [expected timeline for the validated reprocessing campaign](#validated-reprocessing).
 
-Note that VALIDATED data is not yet available for [Level 3 Soil Moisture (SME2) product](#sme2-product-maturity-level).
+Note that VALIDATED [Level 3 Soil Moisture (SME2) products](#validated-sme2) are not yet available.
 :::
 
 (nisar-maturity-levels)=
@@ -26,12 +26,12 @@ Note that VALIDATED data is not yet available for [Level 3 Soil Moisture (SME2) 
 
 NASA uses different [data maturity levels](https://www.earthdata.nasa.gov/learn/earth-observation-data-basics/data-maturity-levels) for data generated over the duration of a mission. There are currently NISAR datasets available for three different maturity levels:
 
-- The BETA collections include products from the first two releases of NISAR data in [January 2026](#timeline-january) and [February 2026](#timeline-february). These products are not fully calibrated, and exhibit a number of [known issues](../data-availability/product-known-issues.md), but are still useful for those who would like to access products from earlier in the mission.
+- The BETA collections include products from the first two releases of NISAR data in [January 2026](#timeline-january) and [February 2026](#timeline-february). These products are not fully calibrated, and exhibit a number of [known issues](../data-availability/product-known-issues.md), but may still be useful for those who would like to access products from earlier in the mission.
 
-- The PROVISIONAL collections include products from the [July 2026](#timeline-calibrated-forward-processing) release. These products are fully calibrated and partially validated, and were used for additional validation efforts.
+- The PROVISIONAL collections include products from the [July 2026](#timeline-calibrated-forward-processing) release. These products are fully calibrated and partially validated, and were used for additional validation efforts. There are a number of [known issues](#provisional-known-issues) users should be aware of when using PROVISIONAL products. 
    - These provisional products are available for all L-band acquisitions from June 17, 2026, through part of October 23, 2026.
 
-- VALIDATED collections were released [November 6, 2026](#validated-reprocessing) for Level 0-2 products, and include products for all NISAR L-band acquisitions starting from October 21, 2026. These products are fully calibrated and validated. 
+- VALIDATED collections were released [November 6, 2026](#validated-reprocessing) for Level 0-2 products, and include products for all NISAR L-band acquisitions starting October 21, 2026. These products are fully calibrated and validated. Users should be aware of the [known issues and limitations](#nisar-validated-known-issues) for these products, some of which will be mitigated in future updates to the processing software. Refer to the [NISAR validated data release notes](#release-notes-p05036) for more information about validated products.
    - Unlike the PROVISIONAL and BETA datasets, the VALIDATED collections do not include the data maturity in the collection name. For example, the PROVISIONAL GCOV collection is `NISAR_L2_GCOV_PROVISIONAL_V1`, while the VALIDATED collection is simply `NISAR_L2_GCOV_V1`.
 
 The BETA products do not generally overlap temporally with the PROVISIONAL products, and, until the [reprocessing campaign](#validated-reprocessing) is complete, BETA and PROVISIONAL data do not overlap temporally with VALIDATED data. Users who want to access the data from earlier in the mission may still find the BETA and/or PROVISIONAL products useful. 
