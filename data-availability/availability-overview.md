@@ -116,7 +116,7 @@ Note that the [Level 3 Soil Moisture (SME2) products in the PROVISIONAL collecti
 
 [Validated NISAR Level 0-2 products were released on November 6, 2026](#nisar-validated-data-nov). The VALIDATED collections include [Level 0-2](#nisar-product-levels) products for all L-band NISAR acquisitions starting October 21, 2026. Refer to the [release notes](#release-notes-p05036) for descriptions of the [improvements that have been made with this release](#p05036-whats-new) and the remaining [known issues](#p05036-known-issues) and [limitations](#p05036-characteristics-limitations).
 
-Note that there are not yet VALIDATED products available for [Level 3 Soil Moisture (SME2) products](#sme2-product-maturity-level). 
+Note that there are not yet VALIDATED products available for [Level 3 Soil Moisture (SME2) products](#validated-sme2).
 
 (validated-reprocessing)=
 ### 2027: Validated reprocessing
@@ -125,6 +125,7 @@ Once forward processing of validated products is underway and any algorithm upda
 
 This reprocessing campaign will generate new versions of Level 0-2 products from the global backlog of all L-band data collected during the science phase of the mission. Data products will be continually published to ASF and made publicly available as they are generated during the reprocessing effort.
 
+(validated-sme2)=
 ### 2027: Validated SME2 products
 
 Once there are sufficiently long time series of validated GCOV products available to validate and refine the Level 3 Soil Moisture (SME2) products, there will be a VALIDATED SME2 collection added to the archive. Until that time, SME2 products will continue to be added to the [PROVISIONAL SME2 collection](#sme2-product-maturity-level). 
