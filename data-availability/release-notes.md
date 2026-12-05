@@ -13,7 +13,7 @@ Starting with this release, NISAR Level 0 through Level 2 products are designate
 
 The project and science teams have examined hundreds of thousands of data products at global and regional scales, both synoptically and through detailed scene analysis. From this analysis, the team has determined that the L0–L2 products are validated and suitable for science, with remaining issues reported below and tracked on the @nisar-validated-known-issues page. 
 
-New L0–L2 products starting with this release are marked VALIDATED and will be found in the Earthdata validated archive.
+New L0–L2 products starting with this release are marked as VALIDATED and stored in the [VALIDATED collections in the Earthdata archive](#collection-short-names). <!--#TODO: add a section somewhere that talks about how to search for product maturity across platforms -->
 
 These products are processed with [NISAR Composite Release ID (CRID) P05036](https://www.earthdata.nasa.gov/data/platforms/space-based-platforms/nisar/nisar-composite-release-id-crid#toc-p05036). Documented known issues are being worked on and will be resolved or mitigated in future releases.
 
