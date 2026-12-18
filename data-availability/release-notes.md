@@ -163,7 +163,7 @@ In the transition between provisional to validated products, interferometric pro
 
 Differences in calibration and phase characteristics between the two versions introduce an additional interferometric phase component. In particular, the ionospheric phase screen datasets in mixed CRID products have unusually high residuals due to amplification factors in the phase screen algorithm.
 
-This impacts products with acquisition dates that cross the processing version transition date of October 21, 2026. These mixed-CRID products will be reprocessed in a [future campaign](#validated-reprocessing) using consistent CRIDs.
+This impacts products where the pair of acquisition dates cross the processing version transition date of October 21, 2026. These mixed-CRID products will be reprocessed in a [future campaign](#validated-reprocessing) using consistent CRIDs.
 
 (p05036-characteristics-limitations)=
 ### Product Characteristics and Limitations
