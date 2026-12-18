@@ -159,9 +159,11 @@ A small fraction of data contain along-track gaps of approximately 2 seconds whe
 (issue-mixed-crids-transitional-insar)=
 #### Mixed CRIDS for transitional interferometry products
 
-In the transition between provisional to validated products, interferometric products are produced by interfering provisional (CRID=[P05023](https://www.earthdata.nasa.gov/data/platforms/space-based-platforms/nisar/nisar-composite-release-id-crid#toc-p05023)) with validated RSLC products (CRID=[P05036](https://www.earthdata.nasa.gov/data/platforms/space-based-platforms/nisar/nisar-composite-release-id-crid#toc-p05036)). Differences in calibration and phase characteristics between the two versions introduce an additional interferometric phase component.
+In the transition between provisional to validated products, interferometric products are produced by interfering provisional (CRID=[P05023](https://www.earthdata.nasa.gov/data/platforms/space-based-platforms/nisar/nisar-composite-release-id-crid#toc-p05023)) with validated RSLC products (CRID=[P05036](https://www.earthdata.nasa.gov/data/platforms/space-based-platforms/nisar/nisar-composite-release-id-crid#toc-p05036)). 
 
-These interferograms will be available for later acquisitions dated October 21, 2026 onward, paired with acquisitions 12 days earlier, or at longer 12-day intervals where needed to find the first suitable earlier acquisition. They will be reprocessed in a future campaign using consistent CRIDs.
+Differences in calibration and phase characteristics between the two versions introduce an additional interferometric phase component. In particular, the ionospheric phase screen datasets in mixed CRID products have unusually high residuals due to amplification factors in the phase screen algorithm.
+
+These interferograms will be available for later acquisitions dated October 21, 2026 onward, paired with acquisitions 12 days earlier, or at longer 12-day intervals where needed to find the first suitable earlier acquisition. They will be reprocessed in a [future campaign](#validated-reprocessing) using consistent CRIDs.
 
 (p05036-characteristics-limitations)=
 ### Product Characteristics and Limitations
