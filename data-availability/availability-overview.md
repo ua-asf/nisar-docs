@@ -4,7 +4,7 @@ short_title: Available Data
 
 # Available NISAR Data
 
-NISAR launched July 30, 2025, and has been successfully collecting data through its Commissioning phase and into the Science phase. The calibration-validation process is complete, and [fully calibrated and validated NISAR L-band products](#nisar-validated-data-nov) are now available to the public.
+NISAR launched July 30, 2025, and successfully completed its Commissioning phase. The calibration-validation process of the Science phase of the mission is complete for Level 0-2 products, and [fully calibrated and validated NISAR L-band products](#nisar-validated-data-nov) are now available to the public.
 
 In addition, [NISAR S-band products](https://bhoonidhi.nrsc.gov.in/NISAR/NisarProducts.html) can be accessed through ISRO's [Bhoonidhi data hub](https://bhoonidhi.nrsc.gov.in/bhoonidhi/home.html). Refer to the [Bhoonidhi NISAR Mission site](https://bhoonidhi.nrsc.gov.in/NISAR/) for more information.
 
@@ -93,7 +93,7 @@ Spatial extent of NISAR L-band data collection, highlighted in green.
 
 All L-band data products processed by the mission are available to the public through the Alaska Satellite Facility.
 
-The nominal data release timeline as of November 2026 is described below.
+The nominal data release timeline as of December 2026 is described below.
 
 (timeline-january)=
 ### Jan 2026: Sample products
@@ -119,15 +119,13 @@ Note that the [Level 3 Soil Moisture (SME2) products in the PROVISIONAL collecti
 Note that there are not yet VALIDATED products available for [Level 3 Soil Moisture (SME2) products](#validated-sme2).
 
 (validated-reprocessing)=
-### 2027: Validated reprocessing
+### Mar-Jun 2027: Validated reprocessing
 
-Once forward processing of validated products is underway and any algorithm updates have been integrated into the processing software, the NISAR project will transition to a reprocessing campaign for data acquired before October 21, 2026. These validated products will supersede any earlier versions of the data in the archive.
+Once forward processing of validated products is underway and any algorithm updates have been integrated into the processing software, the NISAR project will transition to a reprocessing campaign for all L-band data collected during the science phase of the mission. These validated products will supersede any earlier versions of the data in the archive.
 
-This reprocessing campaign will generate new versions of Level 0-2 products from the global backlog of all L-band data collected during the science phase of the mission. Data products will be continually published to ASF and made publicly available as they are generated during the reprocessing effort.
+This reprocessing campaign will generate new versions of products for all acquisitions from November 17, 2025, until the start of the reprocessing campaign. Data products will be continually published to ASF and made publicly available as they are generated during the reprocessing effort, which is expected to take at least three months to complete. 
 
 (validated-sme2)=
-### 2027: Validated SME2 products
+#### Validated SME2 products
 
-Once there are sufficiently long time series of validated GCOV products available to validate and refine the Level 3 Soil Moisture (SME2) products, there will be a VALIDATED SME2 collection added to the archive. Until that time, SME2 products will continue to be added to the [PROVISIONAL SME2 collection](#sme2-product-maturity-level). 
-
-
+Once there are sufficiently long time series of validated GCOV products available to validate and refine the Level 3 Soil Moisture (SME2) products, there will be a VALIDATED SME2 collection added to the archive. This is expected to occur as part of the reprocessing campaign. Until that time, SME2 products will continue to be added to the [PROVISIONAL SME2 collection](#sme2-product-maturity-level). 
