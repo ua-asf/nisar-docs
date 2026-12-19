@@ -35,6 +35,11 @@ This dataset is _not_ generated from NISAR-acquired data. It is modified from an
 
 The DEM files are managed by ASF, and can be found using [Earthdata Search](https://search.earthdata.nasa.gov/search?q=NISAR_DEM) or by [direct S3 access](#aws-s3-access-overview) within the AWS us-west-2 region.
 
+(dem-versions)=
+## DEM Versions
+
+There are two versions of the DEM present in the NISAR_DEM collection. Version 1.3 is used for all NISAR processing using [CRID P05036](#https://www.earthdata.nasa.gov/data/platforms/space-based-platforms/nisar/nisar-composite-release-id-crid#toc-p05036) and higher, while version 1.2 was used to process all NISAR products generated with earlier CRID versions. 
+
 (dem-datasets)=
 ## DEM Datasets
 
