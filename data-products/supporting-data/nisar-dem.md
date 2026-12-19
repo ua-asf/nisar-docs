@@ -219,7 +219,7 @@ https://nisar.asf.earthdatacloud.nasa.gov/NISAR/DEM/v1.2/EPSG3031/EPSG3031.vrt
 1. Create a `.netrc` file containing your Earthdata Login credentials as described in [Creating a .netrc File for Earthdata Login](https://nsidc.org/data/user-resources/help-center/creating-netrc-file-earthdata-login)
 1. Set the following GDAL configuration options via environment variables:
    ```shell
-   export GDAL_DISABLE_READDIR_ON_OPEN=TRUE
+   export GDAL_DISABLE_READDIR_ON_OPEN=EMPTY_DIR
    export GDAL_HTTP_COOKIEFILE=~/cookies.txt
    export GDAL_HTTP_COOKIEJAR=~/cookies.txt
    ```
