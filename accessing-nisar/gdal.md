@@ -84,7 +84,7 @@ Create a file in `~/.gdal/gdalrc` with the following content:
 CPL_VSIL_CURL_CHUNK_SIZE=2097152
 CPL_VSIL_CURL_CACHE_SIZE=67108864
 GDAL_CACHEMAX=64000000
-GDAL_DISABLE_READDIR_ON_OPEN=TRUE
+GDAL_DISABLE_READDIR_ON_OPEN=EMPTY_DIR
 GDAL_HTTP_MERGE_CONSECUTIVE_RANGES=YES
 GDAL_HTTP_MULTIPLEX=YES
 GDAL_NUM_THREADS=ALL_CPUS
@@ -164,7 +164,7 @@ gdal_translate -of GTiff \
                 --config CPL_VSIL_CURL_CHUNK_SIZE 2097152 \
                 --config CPL_VSIL_CURL_CACHE_SIZE 67108864 \
                 --config GDAL_CACHEMAX 64000000 \
-                --config GDAL_DISABLE_READDIR_ON_OPEN=TRUE \
+                --config GDAL_DISABLE_READDIR_ON_OPEN=EMPTY_DIR \
                 --config GDAL_HTTP_MERGE_CONSECUTIVE_RANGES=YES \
                 --config GDAL_HTTP_MULTIPLEX=YES \
                 --config GDAL_NUM_THREADS=ALL_CPUS \
@@ -184,7 +184,7 @@ gdal_translate -of GTiff ^
                 --config CPL_VSIL_CURL_CHUNK_SIZE 2097152 ^
                 --config CPL_VSIL_CURL_CACHE_SIZE 67108864 ^
                 --config GDAL_CACHEMAX 64000000 ^
-                --config GDAL_DISABLE_READDIR_ON_OPEN=TRUE ^
+                --config GDAL_DISABLE_READDIR_ON_OPEN=EMPTY_DIR ^
                 --config GDAL_HTTP_MERGE_CONSECUTIVE_RANGES=YES ^
                 --config GDAL_HTTP_MULTIPLEX=YES ^
                 --config GDAL_NUM_THREADS=ALL_CPUS ^
@@ -234,7 +234,7 @@ gdal_translate -of GTiff \
                 --config CPL_VSIL_CURL_CHUNK_SIZE 2097152 \
                 --config CPL_VSIL_CURL_CACHE_SIZE 67108864 \
                 --config GDAL_CACHEMAX 64000000 \
-                --config GDAL_DISABLE_READDIR_ON_OPEN=TRUE \
+                --config GDAL_DISABLE_READDIR_ON_OPEN=EMPTY_DIR \
                 --config GDAL_HTTP_MERGE_CONSECUTIVE_RANGES=YES \
                 --config GDAL_HTTP_MULTIPLEX=YES \
                 --config GDAL_NUM_THREADS=ALL_CPUS \
@@ -254,7 +254,7 @@ gdal_translate -of GTiff ^
                 --config CPL_VSIL_CURL_CHUNK_SIZE 2097152 ^
                 --config CPL_VSIL_CURL_CACHE_SIZE 67108864 ^
                 --config GDAL_CACHEMAX 64000000 ^
-                --config GDAL_DISABLE_READDIR_ON_OPEN=TRUE ^
+                --config GDAL_DISABLE_READDIR_ON_OPEN=EMPTY_DIR ^
                 --config GDAL_HTTP_MERGE_CONSECUTIVE_RANGES=YES ^
                 --config GDAL_HTTP_MULTIPLEX=YES ^
                 --config GDAL_NUM_THREADS=ALL_CPUS ^
@@ -313,7 +313,7 @@ gdalwarp -of GTiff \
          --config CPL_VSIL_CURL_CHUNK_SIZE 2097152 \
          --config CPL_VSIL_CURL_CACHE_SIZE 67108864 \
          --config GDAL_CACHEMAX 64000000 \
-         --config GDAL_DISABLE_READDIR_ON_OPEN=TRUE \
+         --config GDAL_DISABLE_READDIR_ON_OPEN=EMPTY_DIR \
          --config GDAL_HTTP_MERGE_CONSECUTIVE_RANGES=YES \
          --config GDAL_HTTP_MULTIPLEX=YES \
          --config GDAL_NUM_THREADS=ALL_CPUS \
@@ -337,7 +337,7 @@ gdalwarp -of GTiff ^
          --config CPL_VSIL_CURL_CHUNK_SIZE 2097152 ^
          --config CPL_VSIL_CURL_CACHE_SIZE 67108864 ^
          --config GDAL_CACHEMAX 64000000 ^
-         --config GDAL_DISABLE_READDIR_ON_OPEN=TRUE ^
+         --config GDAL_DISABLE_READDIR_ON_OPEN=EMPTY_DIR ^
          --config GDAL_HTTP_MERGE_CONSECUTIVE_RANGES=YES ^
          --config GDAL_HTTP_MULTIPLEX=YES ^
          --config GDAL_NUM_THREADS=ALL_CPUS ^
@@ -377,7 +377,7 @@ gdalwarp -of GTiff \
          --config CPL_VSIL_CURL_CHUNK_SIZE 2097152 \
          --config CPL_VSIL_CURL_CACHE_SIZE 67108864 \
          --config GDAL_CACHEMAX 64000000 \
-         --config GDAL_DISABLE_READDIR_ON_OPEN=TRUE \
+         --config GDAL_DISABLE_READDIR_ON_OPEN=EMPTY_DIR \
          --config GDAL_HTTP_MERGE_CONSECUTIVE_RANGES=YES \
          --config GDAL_HTTP_MULTIPLEX=YES \
          --config GDAL_NUM_THREADS=ALL_CPUS \
@@ -401,7 +401,7 @@ gdalwarp -of GTiff ^
          --config CPL_VSIL_CURL_CHUNK_SIZE 2097152 ^
          --config CPL_VSIL_CURL_CACHE_SIZE 67108864 ^
          --config GDAL_CACHEMAX 64000000 ^
-         --config GDAL_DISABLE_READDIR_ON_OPEN=TRUE ^
+         --config GDAL_DISABLE_READDIR_ON_OPEN=EMPTY_DIR ^
          --config GDAL_HTTP_MERGE_CONSECUTIVE_RANGES=YES ^
          --config GDAL_HTTP_MULTIPLEX=YES ^
          --config GDAL_NUM_THREADS=ALL_CPUS ^
@@ -436,7 +436,7 @@ gdalwarp -of GTiff \
          --config CPL_VSIL_CURL_CHUNK_SIZE 2097152 \
          --config CPL_VSIL_CURL_CACHE_SIZE 67108864 \
          --config GDAL_CACHEMAX 64000000 \
-         --config GDAL_DISABLE_READDIR_ON_OPEN=TRUE \
+         --config GDAL_DISABLE_READDIR_ON_OPEN=EMPTY_DIR \
          --config GDAL_HTTP_MERGE_CONSECUTIVE_RANGES=YES \
          --config GDAL_HTTP_MULTIPLEX=YES \
          --config GDAL_NUM_THREADS=ALL_CPUS \
@@ -458,7 +458,7 @@ gdalwarp -of GTiff ^
          --config CPL_VSIL_CURL_CHUNK_SIZE 2097152 ^
          --config CPL_VSIL_CURL_CACHE_SIZE 67108864 ^
          --config GDAL_CACHEMAX 64000000 ^
-         --config GDAL_DISABLE_READDIR_ON_OPEN=TRUE ^
+         --config GDAL_DISABLE_READDIR_ON_OPEN=EMPTY_DIR ^
          --config GDAL_HTTP_MERGE_CONSECUTIVE_RANGES=YES ^
          --config GDAL_HTTP_MULTIPLEX=YES ^
          --config GDAL_NUM_THREADS=ALL_CPUS ^
@@ -486,7 +486,7 @@ gdalwarp -of GTiff \
          --config CPL_VSIL_CURL_CHUNK_SIZE 2097152 \
          --config CPL_VSIL_CURL_CACHE_SIZE 67108864 \
          --config GDAL_CACHEMAX 64000000 \
-         --config GDAL_DISABLE_READDIR_ON_OPEN=TRUE \
+         --config GDAL_DISABLE_READDIR_ON_OPEN=EMPTY_DIR \
          --config GDAL_HTTP_MERGE_CONSECUTIVE_RANGES=YES \
          --config GDAL_HTTP_MULTIPLEX=YES \
          --config GDAL_NUM_THREADS=ALL_CPUS \
@@ -508,7 +508,7 @@ gdalwarp -of GTiff ^
          --config CPL_VSIL_CURL_CHUNK_SIZE 2097152 ^
          --config CPL_VSIL_CURL_CACHE_SIZE 67108864 ^
          --config GDAL_CACHEMAX 64000000 ^
-         --config GDAL_DISABLE_READDIR_ON_OPEN=TRUE ^
+         --config GDAL_DISABLE_READDIR_ON_OPEN=EMPTY_DIR ^
          --config GDAL_HTTP_MERGE_CONSECUTIVE_RANGES=YES ^
          --config GDAL_HTTP_MULTIPLEX=YES ^
          --config GDAL_NUM_THREADS=ALL_CPUS ^
