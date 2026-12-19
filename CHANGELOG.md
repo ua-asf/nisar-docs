@@ -7,6 +7,9 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [0.4.44]
 
+### Added
+- Description of the new DEM version 1.3 used to process all products starting with CRID P05036
+
 ### Changed
 - Change GDAL_DISABLE_READDIR_ON_OPEN setting guidance from TRUE to EMPTY_DIR
 
